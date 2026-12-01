@@ -1,4 +1,4 @@
-apache-airflow==3.3.2
+apache-airflow==3.4.0
 # Security updates newer than the release-time Airflow constraints.
 setuptools==84.1.0
 sqlparse==0.6.0
